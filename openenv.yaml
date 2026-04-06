@@ -1,0 +1,15 @@
+name: supportops-env
+description: OpenEnv-style environment for customer support ticket triage and resolution.
+version: 0.1.0
+entrypoint: app.env:SupportOpsEnv
+tasks:
+  - easy_late_delivery
+  - medium_damaged_premium
+  - hard_multi_issue_risk
+observation_model: app.models:Observation
+action_model: app.models:Action
+reward_model: app.models:Reward
+tags:
+  - openenv
+  - customer-support
+  - real-world
